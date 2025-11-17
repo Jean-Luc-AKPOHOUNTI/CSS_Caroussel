@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrousel CSS</title>
+    <link rel="stylesheet" href="./styl.css">
+</head>
+<body>
+    <div class="container">
+        <span style="--i:1"><img src="./images/img1.png" alt=""></span>
+        <span style="--i:2"><img src="./images/img2.png" alt=""></span>
+        <span style="--i:3"><img src="./images/img3.png" alt=""></span>
+        <span style="--i:4"><img src="./images/img4.png" alt=""></span>
+        <span style="--i:5"><img src="./images/img5.png" alt=""></span>
+        <span style="--i:6"><img src="./images/img6.png" alt=""></span>
+        <span style="--i:7"><img src="./images/img7.png" alt=""></span>
+        <span style="--i:8"><img src="./images/img8.png" alt=""></span>
+        <span style="--i:9"><img src="./images/img9.png" alt=""></span>
+    </div>
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrousel Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer utilities {
+      @keyframes gallery {
+        0% { transform: perspective(1000px) rotateY(0deg); }
+        100% { transform: perspective(1000px) rotateY(360deg); }
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#0d102c] flex justify-center items-center h-screen">
+  <div class="relative w-[200px] h-[350px] cursor-pointer [transform-style:preserve-3d] [transform:perspective(1000px)] animate-[gallery_30s_linear_infinite]">
+
+    <span style="--i:1; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img1.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:2; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img2.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:3; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img3.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:4; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img4.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:5; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img5.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:6; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img6.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:7; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img7.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:8; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img8.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+    <span style="--i:9; transform: rotateY(calc(var(--i)*40deg)) translateZ(500px); -webkit-box-reflect: below 1px linear-gradient(transparent,transparent,rgba(0,0,0,0.199));"
+      class="absolute w-full h-full [transform-style:preserve-3d]">
+      <img src="./images/img9.png" alt="" class="absolute rounded-[10px] border-[6px] border-[rgba(106,103,199,0.253)] h-[300px] w-[200px]" />
+    </span>
+
+  </div>
+</body>
+</html> -->
